@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eterna Essência em Missão · Levando o Evangelho onde quase ninguém chega</title>
+<meta name="description" content="Obra missionária nas praças, interiores e lugares remotos. Acompanhe quanto já foi arrecadado para os equipamentos e faça parte com uma oferta de amor.">
+<meta property="og:title" content="Eterna Essência em Missão">
+<meta property="og:site_name" content="Eterna Essência em Missão">
+<meta property="og:description" content="Levando o Evangelho onde quase ninguém chega. Meta de R$ 20.000 em equipamento de som: acompanhe a arrecadação e faça parte.">
+<meta property="og:image" content="https://eternaessencia.salatielbatista.com.br/missao/img/og.jpg">
+<meta property="og:url" content="https://eternaessencia.salatielbatista.com.br/missao/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141a24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23141a24%22/%3E%3Cpath d=%22M14 6h4v6h6v4h-6v10h-4V16H8v-4h6z%22 fill=%22%23fbbf24%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/41738-t.webp" media="(max-width: 600px)">
+<style>
+:root{
+  --bg:#f7f3ec; --card:#ffffff; --ink:#1c1917; --muted:#57534e; --line:#e7e0d4;
+  --accent:#b45309; --accent-ink:#ffffff; --bar:#b45309; --night:#141a24; --night-muted:#cbd5e1;
+  --r:16px; --max:680px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{display:block;max-width:100%}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.6rem,6vw,2.1rem);margin-bottom:.75rem}
+p{margin:0 0 1rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+
+/* HERO */
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:#fff;background:var(--night);overflow:hidden}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,14,22,.15) 0%,rgba(10,14,22,.35) 40%,rgba(10,14,22,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:40px;padding-top:120px}
+.hero .eyebrow{color:#fcd34d}
+.hero h1{font-size:clamp(2.1rem,9vw,3.4rem);margin-bottom:1rem;color:#fff}
+.hero p{font-size:1.08rem;color:#e2e8f0;max-width:34ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:0 24px;border-radius:999px;border:0;font:600 1rem/1.2 Inter,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s ease-out,background-color .15s ease-out}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#92400e}
+.btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--ink)}
+
+/* TERMÔMETRO */
+.meta{margin-top:-28px;position:relative;z-index:2}
+.meta-card{background:var(--card);border-radius:var(--r);padding:24px 22px;box-shadow:0 10px 30px rgba(28,25,23,.10);border:1px solid var(--line)}
+.meta-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.valor{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.2rem,10vw,2.8rem);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.de{color:var(--muted);font-size:1rem}
+.pct{font-weight:700;color:var(--accent);font-size:1.1rem;font-variant-numeric:tabular-nums}
+.bar{height:16px;background:var(--line);border-radius:999px;overflow:hidden;margin:18px 0 12px}
+.bar span{display:block;height:100%;width:100%;background:var(--bar);border-radius:999px;transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.meta-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.95rem;color:var(--muted)}
+.meta-foot strong{color:var(--ink)}
+.meta-card .btn{width:100%;margin-top:20px}
+
+/* MISSÃO */
+.missao p{color:#292524}
+.verso{padding:0;margin:28px 0 0;text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;line-height:1.45}
+.verso cite{display:block;font:500 .9rem Inter,system-ui,sans-serif;color:var(--muted);margin-top:6px;font-style:normal}
+
+/* GALERIA */
+.galeria{padding-top:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.grid button{padding:0;border:0;background:#d6d3d1;border-radius:10px;overflow:hidden;cursor:zoom-in;aspect-ratio:3/4}
+.grid button.wide{grid-column:span 2;aspect-ratio:4/3}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease-out}
+.grid button:hover img{transform:scale(1.03)}
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100svh;width:100%;height:100%}
+dialog::backdrop{background:rgba(5,8,12,.94)}
+dialog .box{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:56px 12px}
+dialog img{max-height:100%;width:auto;border-radius:8px}
+.lb-btn{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;width:48px;height:48px;border-radius:999px;font-size:1.5rem;cursor:pointer}
+.lb-close{top:10px;right:10px}.lb-prev{left:8px;top:50%;transform:translateY(-50%)}.lb-next{right:8px;top:50%;transform:translateY(-50%)}
+
+/* EQUIPAMENTOS */
+.lista{list-style:none;padding:0;margin:20px 0 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.lista li{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-top:1px solid var(--line)}
+.lista li:first-child{border-top:0}
+.lista li span:last-child:not(:first-child){white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+.lista li.total{font-weight:700}
+.lista li.total span:last-child{color:var(--ink)}
+
+/* OFERTAR */
+.ofertar{background:var(--night);color:#f1f5f9}
+.ofertar h2{color:#fff}
+.ofertar .eyebrow{color:#fcd34d}
+.ofertar p{color:var(--night-muted)}
+.pix{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px 20px;margin-top:24px;text-align:center}
+.pix .qr{width:220px;height:220px;margin:0 auto 8px}
+.pix small{color:var(--muted);display:block;margin-bottom:18px;font-size:.9rem}
+.chave-label{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.chave{font-size:1.6rem;font-weight:700;font-variant-numeric:tabular-nums;margin:2px 0 16px;letter-spacing:.01em}
+.pix .btn{width:100%}
+.pix .btn+.btn{margin-top:10px}
+.dados-fav{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;text-align:left;margin:20px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:.95rem}
+.dados-fav dt{color:var(--muted)}.dados-fav dd{margin:0;font-weight:600}
+.ofertar .verso{color:#f8fafc;margin-top:32px}
+.ofertar .verso cite{color:var(--night-muted)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:#15803d;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* OBRIGADO */
+.obrigado{text-align:center}
+.obrigado p{color:#292524;max-width:36ch;margin-left:auto;margin-right:auto}
+footer{padding:28px 0 110px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* CTA FIXO (mobile) */
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;transition:transform .25s ease-out,opacity .25s}
+.sticky .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sticky.off,.sticky:not(.on){transform:translateY(140%);opacity:0;pointer-events:none}
+@media (min-width:720px){.sticky{display:none}footer{padding-bottom:28px}.grid{grid-template-columns:repeat(3,1fr)}.grid button.wide{grid-column:span 3;aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <picture>
+    <source media="(min-width: 601px)" srcset="img/41738-g.webp">
+    <img src="img/41738-t.webp" alt="Pessoas reunidas na rua, à noite, de mãos levantadas durante o culto ao ar livre" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <span class="eyebrow" data-nome>Eterna Essência em Missão</span>
+    <h1>Levando o Evangelho onde quase ninguém chega</h1>
+    <p>Praças, interiores e lugares remotos. Precisamos de equipamentos para que essa obra continue, e você pode fazer parte.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap meta" id="meta" aria-live="polite">
+    <div class="meta-card">
+      <div class="meta-top">
+        <div><div class="valor" id="v-arr">R$ 5.000</div><div class="de">arrecadados de <strong id="v-meta">R$ 20.000</strong></div></div>
+        <div class="pct" id="v-pct">25%</div>
+      </div>
+      <div class="bar" role="progressbar" aria-label="Progresso da arrecadação" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><span id="v-bar"></span></div>
+      <div class="meta-foot"><span>Faltam <strong id="v-falta">R$ 15.000</strong></span><span id="v-atual"></span></div>
+      <a class="btn btn-primary" href="#ofertar">Quero contribuir com uma oferta de amor</a>
+    </div>
+  </div>
+
+  <section class="missao">
+    <div class="wrap">
+      <span class="eyebrow">A missão</span>
+      <h2>Ir até onde as pessoas estão</h2>
+      <p>Nós somos a banda <strong>Eterna Essência</strong>, e a nossa missão é levar louvor e a Palavra de Deus para onde as pessoas estão. Montamos o som na praça, numa rua simples do interior, em lugares remotos onde quase ninguém chega.</p>
+      <p>Ali tem louvor, tem pregação e tem gente ouvindo falar do amor de Cristo, às vezes pela primeira vez. Não é evento, não é espetáculo: é obra missionária, feita com o que temos. E é justamente por isso que precisamos de ajuda para continuar.</p>
+      <blockquote class="verso">“Como ouvirão, se não há quem pregue?”<cite>Romanos 10:14</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="galeria">
+    <div class="wrap">
+      <span class="eyebrow">Fotos do projeto</span>
+      <h2>A obra acontecendo</h2>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="equip">
+    <div class="wrap">
+      <span class="eyebrow">Para que é a oferta</span>
+      <h2>Os equipamentos que levam a pregação ao ar livre</h2>
+      <p>Cada real arrecadado vai para a compra dos equipamentos que tornam a pregação possível ao ar livre.</p>
+      <ul class="lista" id="lista"></ul>
+    </div>
+  </section>
+
+  <section class="ofertar" id="ofertar">
+    <div class="wrap">
+      <span class="eyebrow">Faça parte</span>
+      <h2>Envie sua oferta pelo Pix</h2>
+      <p>Qualquer valor faz diferença. Aponte a câmera do app do banco para o QR Code ou copie a chave.</p>
+      <div class="pix">
+        <img class="qr" src="img/pix-qr.svg" alt="QR Code Pix para oferta" width="220" height="220">
+        <small>QR Code Pix sem valor fixo: você digita quanto quer ofertar.</small>
+        <div class="chave-label">Chave Pix (<span id="p-tipo">celular</span>)</div>
+        <div class="chave" id="p-chave">(86) 98114-1438</div>
+        <button class="btn btn-primary" type="button" id="b-chave">Copiar chave Pix</button>
+        <button class="btn btn-ghost" type="button" id="b-cc">Copiar Pix copia e cola</button>
+        <dl class="dados-fav">
+          <dt>Favorecido</dt><dd id="p-fav">Salatiel Batista da Silva</dd>
+          <dt>Banco</dt><dd id="p-banco">Banco Inter</dd>
+        </dl>
+      </div>
+      <blockquote class="verso">“Cada um contribua segundo propôs no seu coração; não com tristeza ou por necessidade, porque Deus ama ao que dá com alegria.”<cite>2 Coríntios 9:7</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="obrigado">
+    <div class="wrap">
+      <h2>Obrigado por caminhar com a gente</h2>
+      <p>A sua oferta vai chegar a praças, ruas e interiores onde você talvez nunca pise, mas onde alguém vai ouvir a Palavra.</p>
+      <p>Vamos atualizar esta página a cada nova oferta, para que você acompanhe com transparência cada passo até a meta.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span data-nome-rodape>Eterna Essência em Missão</span> · Praças, interiores e lugares remotos</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn btn-primary" href="#ofertar">Ofertar via Pix</a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<dialog id="lb" aria-label="Foto ampliada">
+  <div class="box">
+    <img id="lb-img" src="img/41730-t.webp" alt="Foto ampliada do projeto">
+    <button class="lb-btn lb-close" type="button" aria-label="Fechar">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Próxima foto">›</button>
+  </div>
+</dialog>
+
+<script>
+const FOTOS = [
+  ["41730","Culto na rua à noite, pessoas sentadas diante do som e da mesa",1],
+  ["41721","Louvor na praça durante o dia, com teclado e som montados"],
+  ["41725","Pessoas reunidas na rua à noite ouvindo a pregação"],
+  ["41722","Equipe na praça durante o dia, ao lado das caixas de som"],
+  ["41728","Pregadores à frente da mesa, com a Bíblia aberta"],
+  ["41723","Momento de louvor na praça, com microfone"],
+  ["41727","Culto na rua, visto de trás do público"],
+  ["41729","Equipe à frente durante o culto noturno"],
+  ["41726","Pessoas atentas durante a pregação"],
+  ["41739","Público reunido na rua durante o louvor"],
+  ["41741","Rostos atentos à mensagem"],
+  ["41731","Plano aberto do culto ao ar livre",1],
+];
+const brl = c => { const v=c/100; return "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}); };
+const $ = id => document.getElementById(id);
+const toast = msg => { const t=$("toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("on"),2200); };
+
+async function copiar(txt, ok){
+  try { await navigator.clipboard.writeText(txt); }
+  catch(e){ const a=document.createElement("textarea"); a.value=txt; a.setAttribute("readonly",""); a.style.position="fixed"; a.style.opacity="0"; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); }
+  toast(ok);
+}
+
+// galeria + lightbox
+const grid=$("grid"), lb=$("lb"), lbImg=$("lb-img"); let atual=0;
+FOTOS.forEach(([id,alt,wide],i)=>{
+  const b=document.createElement("button"); b.type="button"; if(wide) b.className="wide";
+  b.setAttribute("aria-label","Ampliar foto: "+alt);
+  b.innerHTML=`<img src="img/${id}-t.webp" alt="${alt}" loading="lazy" decoding="async">`;
+  b.onclick=()=>abrir(i); grid.appendChild(b);
+});
+function abrir(i){ atual=(i+FOTOS.length)%FOTOS.length; lbImg.src=`img/${FOTOS[atual][0]}-g.webp`; lbImg.alt=FOTOS[atual][1]; if(!lb.open) lb.showModal(); }
+lb.querySelector(".lb-close").onclick=()=>lb.close();
+lb.querySelector(".lb-prev").onclick=()=>abrir(atual-1);
+lb.querySelector(".lb-next").onclick=()=>abrir(atual+1);
+lb.addEventListener("click",e=>{ if(e.target.classList.contains("box")) lb.close(); });
+document.addEventListener("keydown",e=>{ if(!lb.open) return; if(e.key==="ArrowLeft") abrir(atual-1); if(e.key==="ArrowRight") abrir(atual+1); });
+let x0=null; lb.addEventListener("touchstart",e=>x0=e.touches[0].clientX,{passive:true});
+lb.addEventListener("touchend",e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>50) abrir(atual+(dx<0?1:-1)); x0=null; });
+
+// CTA fixo some quando o bloco do Pix está na tela
+// CTA fixo: aparece só depois que o termômetro sai da tela e some no bloco do Pix
+const st=$("sticky");
+new IntersectionObserver(([e])=>st.classList.toggle("on",!e.isIntersecting&&e.boundingClientRect.top<0),{threshold:0}).observe($("meta"));
+new IntersectionObserver(([e])=>st.classList.toggle("off",e.isIntersecting),{threshold:.15}).observe($("ofertar"));
+
+// dados
+fetch("dados.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  const arr=d.entradas.reduce((s,e)=>s+e.valor_centavos,0), meta=d.meta_centavos;
+  const pct=Math.min(100,arr*100/meta), falta=Math.max(0,meta-arr);
+  $("v-arr").textContent=brl(arr); $("v-meta").textContent=brl(meta);
+  $("v-pct").textContent=(pct<10&&pct%1?pct.toFixed(1).replace(".",","):Math.floor(pct))+"%";
+  $("v-falta").textContent=falta?brl(falta):"nada, meta alcançada!";
+  document.querySelector(".bar").setAttribute("aria-valuenow",Math.round(pct));
+  requestAnimationFrame(()=>requestAnimationFrame(()=>$("v-bar").style.transform="scaleX("+(pct/100)+")"));
+  if(d.atualizado_em){ const t=new Date(d.atualizado_em); $("v-atual").textContent="Atualizado em "+t.toLocaleDateString("pt-BR"); }
+
+  const nome=(d.projeto&&d.projeto.nome||"").trim();
+  if(nome){
+    document.querySelectorAll("[data-nome],[data-nome-rodape]").forEach(el=>el.textContent=nome);
+  }
+
+  const ul=$("lista"), eq=(d.projeto&&d.projeto.equipamentos)||[];
+  if(eq.length){
+    eq.forEach(e=>{ const li=document.createElement("li"); li.innerHTML="<span></span><span></span>"; li.children[0].textContent=e.item; li.children[1].textContent=e.valor_centavos?brl(e.valor_centavos):""; ul.appendChild(li); });
+  } else {
+    ul.hidden=true;
+  }
+  const tot=document.createElement("li"); tot.className="total"; tot.innerHTML="<span>Total necessário</span><span></span>"; tot.children[1].textContent=brl(meta); ul.appendChild(tot);
+
+  const p=d.pix||{};
+  if(p.chave_exibida) $("p-chave").textContent=p.chave_exibida;
+  if(p.tipo) $("p-tipo").textContent=p.tipo.toLowerCase();
+  if(p.favorecido) $("p-fav").textContent=p.favorecido;
+  if(p.banco) $("p-banco").textContent=p.banco;
+  $("b-chave").onclick=()=>copiar(p.chave||"+5586981141438","Chave Pix copiada");
+  $("b-cc").onclick=()=>copiar(p.copia_e_cola,"Pix copia e cola copiado. Cole no app do banco.");
+}).catch(()=>{ /* mantém os valores estáticos do HTML */ });
+</script>
+</body>
+</html>

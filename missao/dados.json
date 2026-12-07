@@ -1,0 +1,30 @@
+{
+  "meta_centavos": 2000000,
+  "atualizado_em": "2026-12-07T13:00:00",
+  "projeto": {
+    "nome": "Eterna Essência em Missão",
+    "equipamentos": [
+      {
+        "item": "Equipamento de som para levar o louvor e a Palavra às praças e aos interiores: caixas e aparelhos de som que vão permitir chegar a mais lugares."
+      }
+    ]
+  },
+  "pix": {
+    "chave": "+5586981141438",
+    "chave_exibida": "(86) 98114-1438",
+    "tipo": "Celular",
+    "favorecido": "Salatiel Batista da Silva",
+    "banco": "Banco Inter",
+    "nome_qr": "SALATIEL BATISTA DA SILVA",
+    "cidade_qr": "CASTELO DO PIAU",
+    "copia_e_cola": "00020126360014br.gov.bcb.pix0114+55869811414385204000053039865802BR5925SALATIEL BATISTA DA SILVA6015CASTELO DO PIAU62070503***6304D46C"
+  },
+  "entradas": [
+    {
+      "id": 1,
+      "data": "2026-12-07",
+      "valor_centavos": 500000,
+      "descricao": "Saldo inicial"
+    }
+  ]
+}
